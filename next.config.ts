@@ -162,9 +162,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-//export default withNextIntl(nextConfig);
-const config = withNextIntl(nextConfig);
-
-export { config as nextConfig };
-
-export default config;
+export default withNextIntl(nextConfig);
